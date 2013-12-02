@@ -1,11 +1,10 @@
-The Configuration Spec takes the general form:
+The Configuration Spec is a dictionary which represents all settings that an object in Exhibit requires, taking the form:
 
     {
-        "minimumCount":     { "type": "int", "defaultValue": 1 },
-        "showMissing":      { "type": "boolean", "defaultValue": true },
-        "missingLabel":     { "type": "text" }
+        "SETTING_NAME":     { SETTING DEFINITION }
     };
 
+This dictionary alone should be enough for an object to configure itself with defaults, and also enough to load override settings from the DOM or a supplied JSON object.
 
 ## Int fields
 
