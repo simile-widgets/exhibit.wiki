@@ -17,22 +17,22 @@ The Configuration Spec takes the general form:
 
 ## Boolean fields
 
-   { "type": "boolean", "defaultValue": true },
+    { "type": "boolean", "defaultValue": true },
 
 ## List fields
 
 List fields take any of the types above (e.g., `boolean`, `text`, `int`, etc) but also take a dimension field
 
-   { "type": "boolean", "defaultValue": true, "dimension": 3 },
+    { "type": "boolean", "defaultValue": true, "dimension": 3 },
 
 This would attempt to parse the value as a comma-separated list. It will result in a 3-element array. If the comma-separated list contains more than three elements, only the first three will be used. If it contains less, the remaining will be filled with the defaultValue (or null if no defaultValue is specified).
 
 If the dimension is an asterisks, it means the resulting list will be however long the comma-separated list is. If the value is the empty string, it will be an empty list.
  
-   { "type": "boolean", "defaultValue": true, "dimension": "*" },
+    { "type": "boolean", "defaultValue": true, "dimension": "*" },
 
 ## Attribute name
 
 Sometimes it may be useful to have a setting loaded from an attribute different than the setting name. The following will load the setting FOO from the attribute BAR:
 
-   "FOO": { "type": "text", "attributeName": "BAR" },
+    "FOO": { "type": "text", "attributeName": "BAR" },
