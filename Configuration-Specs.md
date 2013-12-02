@@ -9,27 +9,27 @@ The Configuration Spec takes the general form:
 
 ## Int fields
 
-    { "type": "int", "defaultValue": 1 }
+    "anIntSetting": { "type": "int", "defaultValue": 1 }
 
 ## String fields
 
-    { "type": "text" }
+    "aTextSetting": { "type": "text" }
 
 ## Boolean fields
 
-    { "type": "boolean", "defaultValue": true },
+    "aBooleanSetting": { "type": "boolean", "defaultValue": true },
 
 ## List fields
 
 List fields take any of the types above (e.g., `boolean`, `text`, `int`, etc) but also take a dimension field
 
-    { "type": "boolean", "defaultValue": true, "dimension": 3 },
+    "listOfThreeBools": { "type": "boolean", "defaultValue": true, "dimension": 3 },
 
 This would attempt to parse the value as a comma-separated list. It will result in a 3-element array. If the comma-separated list contains more than three elements, only the first three will be used. If it contains less, the remaining will be filled with the defaultValue (or null if no defaultValue is specified).
 
 If the dimension is an asterisks, it means the resulting list will be however long the comma-separated list is. If the value is the empty string, it will be an empty list.
  
-    { "type": "boolean", "defaultValue": true, "dimension": "*" },
+    "listOfNBools": { "type": "boolean", "defaultValue": true, "dimension": "*" },
 
 ## Attribute name
 
