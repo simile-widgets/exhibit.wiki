@@ -107,11 +107,11 @@ You no longer need a `__history__.html` file to accompany your Exhibit files.
   </tr>
   <tr>
     <td>Slider</td>
-    <td>See below<sup>1</sup></td>
+    <td>Fully Implemented<sup>1</sup></td>
   </tr>
   <tr>
     <td>Image</td>
-    <td>No plans to implement</td>
+    <td>in HEAD</td>
   </tr>
 </tbody>
 </table>
