@@ -14,9 +14,9 @@ Depending on your operating system, you may already have an HTTP server at your 
 
 ## Acquire Code
 
-If you are planning to contribute your work back to the project, consider getting a GitHub account so you can fork the project and issue pull requests later to fold your changes back into the main branch.  You can get the code by viewing [the project front page](https://github.com/zepheira/exhibit3) and using your preferred method of Git access to clone the main repository.  E.g., for read only access:
+If you are planning to contribute your work back to the project, consider getting a GitHub account so you can fork the project and issue pull requests later to fold your changes back into the main branch.  You can get the code by viewing [the project front page](https://github.com/simile-widgets/exhibit) and using your preferred method of Git access to clone the main repository.  E.g., for read only access:
 
-`% git clone git://github.com/zepheira/exhibit3.git`
+`% git clone git@github.com:simile-widgets/exhibit.git`
 
 ## Serving Code
 
