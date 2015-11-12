@@ -1,20 +1,20 @@
-The following table compares feature gaps between Exhibit 3.0 and the previous release, Exhibit 2.2.0.  This list will be updated as gaps are addressed.
+The following table compares feature gaps between Exhibit 3 and the previous release, Exhibit 2.2.0.  This list will be updated as gaps are addressed.
 
-Some of the features are marked as "no plans to implement" which suggests interested parties may want to develop and deploy them as Exhibit 3.0 extensions.  They are likely to be too niche to include in the core of Exhibit 3.0, but discussion is welcome.
+Some of the features are marked as "no plans to implement" which suggests interested parties may want to develop and deploy them as Exhibit 3.0 extensions.  They are likely to be too niche to include in the core of Exhibit 3, but discussion is welcome.
 
 ## General
 
 The expression language remains the same.
 
-The Exhibit attribute-based configuration has changed for HTML5.  A compatibility mode remains for Exhibits in XHTML files.  HTML5 does not support XML namespaces, providing a new custom attribute mode in its stead.  Moving from Exhibit 2.2.0 in XHTML to Exhibit 3.0 in HTML5 requires changing all attributes prefixed with `ex:` to be prefixed with `data-ex-` instead.  In addition, all capital letters within the attribute name should be converted to a hyphen and lower case, e.g., `ex:itemTypes` becomes `data-ex-item-types`.  The HTML5 data attribute API treats capitalization differently during document processing and when attribute access occurs, necessitating the change to hyphenation.
+The Exhibit attribute-based configuration has changed for HTML5.  A compatibility mode remains for Exhibits in XHTML files.  HTML5 does not support XML namespaces, providing a new custom attribute mode in its stead.  Moving from Exhibit 2.2.0 in XHTML to Exhibit 3 in HTML5 requires changing all attributes prefixed with `ex:` to be prefixed with `data-ex-` instead.  In addition, all capital letters within the attribute name should be converted to a hyphen and lower case, e.g., `ex:itemTypes` becomes `data-ex-item-types`.  The HTML5 data attribute API treats capitalization differently during document processing and when attribute access occurs, necessitating the change to hyphenation.
 
 Anything used in a `rel` attribute has changed from using the `/` character to the `-` character.  The `/` usage is deprecated; it will still work now but will not in the future.  This mostly pertains to `<link rel="exhibit-data" ...>`.
 
-Updated, native browser JSON libraries are now used.  These implement a much stricter implementation of the JSON specification.  A one off extension to [upgrade JSON](https://github.com/zepheira/exhibit3/issues/37) was added to the selection of Exhibit extensions.  Otherwise, you may need to run your existing Exhibit JSON through [JSONlint](http://jsonlint.com/) to re-qualify it for use with Exhibit 3.0.
+Updated, native browser JSON libraries are now used.  These implement a much stricter implementation of the JSON specification.  A one off extension to [upgrade JSON](https://github.com/zepheira/exhibit3/issues/37) was added to the selection of Exhibit extensions.  Otherwise, you may need to run your existing Exhibit JSON through [JSONlint](http://jsonlint.com/) to re-qualify it for use with Exhibit 3.
 
 Loading extensions should now be done using a `<link>` element instead of a `<script>` to allow Exhibit to load them in the right order.  For example, loading maps should be done with `<link rel="exhibit-extension" href="path/to/map/map-extension.js">`.
 
-A new component, the control panel, was added to Exhibit 3.0 to contain Exhibit-wide widgets, like the new bookmarking widget.
+A new component, the control panel, was added to Exhibit 3 to contain Exhibit-wide widgets, like the new bookmarking widget.
 
 You no longer need a `__history__.html` file to accompany your Exhibit files.
 
@@ -24,7 +24,7 @@ You no longer need a `__history__.html` file to accompany your Exhibit files.
 <thead>
   <tr>
    <th>Exhibit 2.2.0 feature</th>
-   <th>Exhibit 3.0 status</th>
+   <th>Exhibit 3 status</th>
   </tr>
 </thead>
 <tbody>
@@ -50,7 +50,7 @@ You no longer need a `__history__.html` file to accompany your Exhibit files.
   </tr>
   <tr>
     <td>Chart Extension</td>
-    <td>Not yet implemented</td>
+    <td>Implemented by <a href="http://projects.csail.mit.edu/exhibit/Extensions/">Haystack group</a></td>
   </tr>
   <tr>
     <td>Timeplot Extension</td>
@@ -77,7 +77,7 @@ You no longer need a `__history__.html` file to accompany your Exhibit files.
 <thead>
   <tr>
    <th>Exhibit 2.2.0 feature</th>
-   <th>Exhibit 3.0 status</th>
+   <th>Exhibit 3 status</th>
   </tr>
 </thead>
 <tbody>
@@ -116,7 +116,7 @@ You no longer need a `__history__.html` file to accompany your Exhibit files.
 </tbody>
 </table>
 
-(1) The Slider Facet can probably be better implemented using new elements available in HTML 5.  The pre-HTML 5 version may be made available as a backwards compatibility headed towards deprecation.  This will not take place during the initial phases of Exhibit 3.0 development.
+(1) The Slider Facet can probably be better implemented using new elements available in HTML 5.  The pre-HTML 5 version may be made available as a backwards compatibility headed towards deprecation. 
 
 ## Exporters
 
@@ -124,7 +124,7 @@ You no longer need a `__history__.html` file to accompany your Exhibit files.
 <thead>
   <tr>
    <th>Exhibit 2.2.0 feature</th>
-   <th>Exhibit 3.0 status</th>
+   <th>Exhibit 3 status</th>
   </tr>
 </thead>
 <tbody>
@@ -161,7 +161,7 @@ You no longer need a `__history__.html` file to accompany your Exhibit files.
 <thead>
   <tr>
    <th>Exhibit 2.2.0 feature</th>
-   <th>Exhibit 3.0 status</th>
+   <th>Exhibit 3 status</th>
   </tr>
 </thead>
 <tbody>
@@ -190,6 +190,10 @@ You no longer need a `__history__.html` file to accompany your Exhibit files.
     <td>No plans to implement</td>
   </tr>
   <tr>
+    <td>Embedded HTML Table Framework</td>
+    <td>Fully Implemented</td>
+  </tr>
+  <tr>
     <td>Generic HTML Table Framework</td>
     <td>No plans to implement<sup>3</sup></td>
   </tr>
@@ -214,7 +218,7 @@ You no longer need a `__history__.html` file to accompany your Exhibit files.
 <thead>
   <tr>
    <th>Exhibit 2.2.0 feature</th>
-   <th>Exhibit 3.0 status</th>
+   <th>Exhibit 3 status</th>
   </tr>
 </thead>
 <tbody>
@@ -248,7 +252,7 @@ You no longer need a `__history__.html` file to accompany your Exhibit files.
   </tr>
   <tr>
     <td>Bookmark</td>
-    <td>New to Exhibit 3.0</td>
+    <td>New to Exhibit 3</td>
   </tr>
   <tr>
     <td>History Reset Development Tool</td>
@@ -267,7 +271,7 @@ The localization system has changed significantly.  All locales require a new ke
 <thead>
   <tr>
    <th>Exhibit 2.2.0 locale</th>
-   <th>Exhibit 3.0 status</th>
+   <th>Exhibit 3 status</th>
   </tr>
 </thead>
 <tbody>
